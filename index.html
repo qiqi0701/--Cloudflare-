@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d9edff" />
+    <meta name="description" content="企鹅咖啡，把喝咖啡变成一件不用赶时间的小事。" />
+    <title>企鹅咖啡 | 认真享受一小口</title>
+    <link rel="preload" as="image" href="./assets/penguin-sit.png" />
+    <link rel="stylesheet" href="./styles.css?v=20260819-2" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="企鹅咖啡首页">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>企鹅咖啡</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#story">品牌故事</a>
+        <a href="#signature">招牌咖啡</a>
+      </nav>
+      <a class="order-button" href="#order">点一杯咖啡 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="liquid-canvas" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <h1 id="hero-title" class="gradient-title"><span class="hero-title-small">像企鹅一样</span><br />认真享受一小口</h1>
+          <form class="order-input" id="order" novalidate>
+            <label class="sr-only" for="coffee-wish">告诉我们你今天想喝什么</label>
+            <div class="input-row">
+              <input id="coffee-wish" name="coffee-wish" type="text" placeholder="今天想喝什么？" autocomplete="off" />
+              <button type="submit" aria-label="提交点单意向">→</button>
+            </div>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="hero-stage" aria-roledescription="轮播" aria-label="企鹅咖啡风味轮播">
+          <div class="sun-disc" aria-hidden="true"></div>
+          <div class="flavor-copy" aria-live="polite">
+            <span class="flavor-index">风味 01</span>
+            <strong>海盐奶盖</strong>
+            <small>咸一点，甜得刚刚好</small>
+          </div>
+          <div class="penguin-frame">
+            <img id="hero-penguin" src="./assets/penguin-sit.png" alt="歪着头坐下的企鹅" />
+          </div>
+          <div class="flavor-dots" role="tablist" aria-label="选择咖啡风味">
+            <button class="flavor-dot is-active" role="tab" aria-selected="true" data-slide="0"><span>01</span><b>海盐奶盖</b><em>柔软的咸甜</em></button>
+            <button class="flavor-dot" role="tab" aria-selected="false" data-slide="1"><span>02</span><b>贝壳冷萃</b><em>清爽地醒来</em></button>
+            <button class="flavor-dot" role="tab" aria-selected="false" data-slide="2"><span>03</span><b>榛果漂浮</b><em>浓郁也轻盈</em></button>
+            <button class="flavor-dot" role="tab" aria-selected="false" data-slide="3"><span>04</span><b>慢慢喝</b><em>这一口不赶时间</em></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="story" aria-labelledby="story-title">
+        <p>关于我们</p>
+        <h2 id="story-title">咖啡不是闹钟。<br />它可以只是一段休息。</h2>
+        <div class="story-copy">
+          <p>我们把每一杯做得认真，也把喝它的节奏留给你。企鹅咖啡相信，真正舒服的日常不需要倒计时。</p>
+          <span>豆子慢烘，奶泡轻一点，心情松一点。</span>
+        </div>
+      </section>
+
+      <section class="signature" id="signature" aria-labelledby="signature-title">
+        <div class="section-heading">
+          <h2 id="signature-title">今天，想和哪只企鹅坐一会儿？</h2>
+          <p>三杯招牌，三种不同的慢下来。</p>
+        </div>
+
+        <article class="product product-salt">
+          <div class="product-visual">
+            <span class="orbit orbit-one" aria-hidden="true"></span>
+            <img src="./assets/penguin-sit.png" alt="海盐拿铁对应的歪头企鹅形象" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="rating" aria-label="评分 4.9 分">★★★★★ <span>4.9</span></div>
+            <h3>海盐拿铁</h3>
+            <p>绵密奶泡碰上一点海盐，焦糖甜感被轻轻托起。适合想被安慰一下的下午。</p>
+            <div class="product-action"><strong>¥28</strong><button type="button" data-product="海盐拿铁">添加 <span>＋</span></button></div>
+          </div>
+        </article>
+
+        <article class="product product-shell">
+          <div class="product-visual">
+            <span class="orbit orbit-two" aria-hidden="true"></span>
+            <img src="./assets/penguin-wave.png" alt="贝壳冷萃对应的挥手企鹅形象" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="rating" aria-label="评分 4.8 分">★★★★★ <span>4.8</span></div>
+            <h3>贝壳冷萃</h3>
+            <p>清爽的可可与柑橘尾韵，像海边吹来一阵凉风。干净、轻盈，醒得不声不响。</p>
+            <div class="product-action"><strong>¥32</strong><button type="button" data-product="贝壳冷萃">添加 <span>＋</span></button></div>
+          </div>
+        </article>
+
+        <article class="product product-hazelnut">
+          <div class="product-visual">
+            <span class="orbit orbit-three" aria-hidden="true"></span>
+            <img src="./assets/penguin-ring.png" alt="榛果漂浮摩卡对应的救生圈企鹅形象" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="rating" aria-label="评分 4.9 分">★★★★★ <span>4.9</span></div>
+            <h3>榛果漂浮摩卡</h3>
+            <p>浓可可、烤榛果和一勺轻盈奶霜。像抱住软软的救生圈，放心漂一会儿。</p>
+            <div class="product-action"><strong>¥32</strong><button type="button" data-product="榛果漂浮摩卡">添加 <span>＋</span></button></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="closing" aria-label="品牌结语">
+        <img src="./assets/penguin-wave.png" alt="向你挥手的企鹅" loading="lazy" />
+        <div><p>不赶时间的话</p><h2>再坐五分钟吧。</h2></div>
+        <a href="#order">点一杯咖啡</a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span></span><span>企鹅咖啡</span></a>
+      <p>认真做咖啡，松弛过一天。</p>
+      <span>© 2026 企鹅咖啡</span>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js?v=20260819-2"></script>
+  </body>
+</html>

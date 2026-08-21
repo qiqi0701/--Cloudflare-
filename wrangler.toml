@@ -1,0 +1,3 @@
+name = "penguin-coffee"
+pages_build_output_dir = "./dist/client"
+
